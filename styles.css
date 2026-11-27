@@ -340,3 +340,4 @@ section[id] { scroll-margin-top: 76px; }
 .plan li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
 .plan .price { flex: 0 0 auto; }
 .plan .btn { margin-top: auto; }
+.plan-featured ul { border-top-color: var(--line-light); }
