@@ -102,7 +102,7 @@
       status: 'new',
       source_page: window.location.href.slice(0, 500),
       details: {
-        kind: need === 'front-desk' ? 'front-desk-demo' : 'website-request',
+        kind: ({ 'front-desk': 'front-desk-demo', 'growth-suite': 'growth-suite-trial', 'white-label': 'agency-waitlist', 'affiliate': 'affiliate-application' })[need] || 'website-request',
         need: need,
         industry: form.industry.value,
         city: form.city.value.trim(),
