@@ -335,3 +335,8 @@ section[id] { scroll-margin-top: 76px; }
 .plan .pkg-tag { position: absolute; top: 1.1rem; left: 1.5rem; margin: 0; }
 
 .nav-links a { white-space: nowrap; }
+.plan ul { list-style: none; padding: 1.2rem 0 0; margin: 0 0 1.5rem; border-top: 1px solid var(--line-dark); display: grid; gap: 0.55rem; font-size: var(--text-sm); }
+.plan li { padding-left: 1.3rem; position: relative; }
+.plan li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+.plan .price { flex: 0 0 auto; }
+.plan .btn { margin-top: auto; }
