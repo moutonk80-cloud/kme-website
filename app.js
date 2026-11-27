@@ -7,10 +7,10 @@
   // $5 trial checkout links for the software plans.
   // Leave a plan empty and its button keeps going to the sign-up form.
   var TRIAL_CHECKOUT = {
-    'starter': '',
-    'business': '',
-    'agency': '',
-    'saas-pro': ''
+    'starter': 'https://app.kareemmoutonenterprises.com/pricing',
+    'business': 'https://app.kareemmoutonenterprises.com/pricing',
+    'agency': 'https://app.kareemmoutonenterprises.com/pricing',
+    'saas-pro': 'https://app.kareemmoutonenterprises.com/pricing'
   };
   var PLAN_NAMES = { 'starter': 'Starter', 'business': 'Business', 'agency': 'Agency', 'saas-pro': 'SaaS Pro' };
   document.querySelectorAll('.plan a[data-package]').forEach(function (btn) {
