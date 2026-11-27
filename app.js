@@ -4,6 +4,25 @@
   var SUPABASE_URL = 'https://aqgdmjmjwxjjxkjespgw.supabase.co/rest/v1/funnel_leads';
   var SUPABASE_KEY = 'sb_publishable_X2I-tkP_g-w03Kl2aNUfAQ_cd6tUyUL';
 
+  // $5 trial checkout links for the software plans.
+  // Leave a plan empty and its button keeps going to the sign-up form.
+  var TRIAL_CHECKOUT = {
+    'starter': '',
+    'business': '',
+    'agency': '',
+    'saas-pro': ''
+  };
+  var PLAN_NAMES = { 'starter': 'Starter', 'business': 'Business', 'agency': 'Agency', 'saas-pro': 'SaaS Pro' };
+  document.querySelectorAll('.plan a[data-package]').forEach(function (btn) {
+    var plan = btn.getAttribute('data-package');
+    var url = TRIAL_CHECKOUT[plan];
+    if (!url) return;
+    btn.setAttribute('href', url);
+    btn.removeAttribute('data-package');
+    btn.removeAttribute('data-need');
+    btn.textContent = 'Start ' + PLAN_NAMES[plan] + ' trial for $5';
+  });
+
   var form = document.getElementById('plan-form');
   if (!form) return;
 
