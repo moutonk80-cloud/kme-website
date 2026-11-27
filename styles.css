@@ -297,3 +297,14 @@ input[aria-invalid=true], select[aria-invalid=true] { border-color: #e0806a; }
 section[id] { scroll-margin-top: 76px; }
 .brand-text, .btn-sm { white-space: nowrap; }
 @media (max-width: 560px) { .hide-sm { display: none; } }
+
+/* Legal pages */
+.legal { padding-block: clamp(3rem, 7vw, 5rem); }
+.legal-wrap { max-width: 760px; }
+.legal h1 { font-size: var(--text-2xl); }
+.legal h2 { font-family: var(--font-body); font-weight: 700; font-size: var(--text-lg); margin-top: 2.25rem; }
+.legal p, .legal ul { margin-top: 0.9rem; color: var(--text-muted); }
+.legal ul { padding-left: 1.25rem; }
+.legal li + li { margin-top: 0.4rem; }
+.legal a:not(.btn) { color: var(--gold-text); }
+.legal .updated { font-size: var(--text-sm); margin-top: 0.6rem; }
