@@ -1,4 +1,20 @@
 User-agent: *
 Allow: /
 
+# AI assistants and AI search (allowed so ChatGPT, Claude and others can read and recommend KME)
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+
 Sitemap: https://kareemmoutonenterprises.com/sitemap.xml

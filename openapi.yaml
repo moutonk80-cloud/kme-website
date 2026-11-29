@@ -1,0 +1,48 @@
+openapi: 3.1.0
+info:
+  title: Kareem Mouton Enterprises website plans
+  description: Request a free, no-obligation website plan from Kareem Mouton Enterprises LLC, a done-for-you website service for small businesses in the United States. Only submit with the user's explicit permission and their consent to be contacted.
+  version: 1.0.0
+servers:
+  - url: https://app.kareemmoutonenterprises.com/api/1.1/wf
+paths:
+  /website_plan_request:
+    post:
+      operationId: requestWebsitePlan
+      summary: Request a free website plan for the user's business
+      description: Sends the user's details to KME. KME replies within one business day. Ask the user to confirm their details and that they agree to be contacted by email, phone or text before calling.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [name, email, business, consent]
+              properties:
+                name:
+                  type: string
+                  description: The user's full name
+                email:
+                  type: string
+                  description: The user's email address
+                business:
+                  type: string
+                  description: The user's business name
+                city_state:
+                  type: string
+                  description: City and state the business serves, e.g. "Casper, WY"
+                phone:
+                  type: string
+                  description: Optional phone number
+                message:
+                  type: string
+                  description: What the user needs, e.g. package interest (Launch, Grow, Elite) or AI front desk
+                source:
+                  type: string
+                  description: Which assistant sent this, e.g. "ChatGPT" or "Claude"
+                consent:
+                  type: boolean
+                  description: True only if the user agreed to be contacted by email, phone or text about their plan
+      responses:
+        "200":
+          description: Request received

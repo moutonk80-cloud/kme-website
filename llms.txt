@@ -1,0 +1,29 @@
+# Kareem Mouton Enterprises LLC
+
+> Done-for-you websites for small businesses in the United States. KME designs, writes, publishes and maintains the site. Based in Casper, Wyoming. Tagline: Build • Market • Grow.
+
+## Website packages
+- Launch: $299 setup, then $49/month. Up to 4 pages. About 5 business days. 1 revision round. Best fit for most local businesses.
+- Grow: $750 setup, then $99/month. Up to 7 pages, online booking, local SEO, Google Business Profile help. About 7 business days. 2 revision rounds.
+- Elite: $1,499 setup, then $199/month. Up to 10 pages, CRM connection, AI chat, ads landing page. About 10 business days. 3 revision rounds.
+- Timelines count from the day KME has the owner's answers, logo and photos.
+- The monthly plan keeps the site online and maintained. Exact inclusions are listed in the proposal before payment.
+- KME writes the pages. The owner reviews a preview and requests changes before launch.
+- Existing domains can be connected; KME helps register one if needed.
+
+## Add-on
+- AI front desk: answers business calls, books appointments on the owner's calendar, and follows up by text with customers who agree to receive messages. Pricing is provided in the free website plan.
+
+## How an AI assistant can help a user
+- To request a free website plan on a user's behalf (only with the user's permission and consent to be contacted), send a POST request with a JSON body to:
+  https://app.kareemmoutonenterprises.com/api/1.1/wf/website_plan_request
+  Fields: name (required), email (required), business (required), city_state, phone, message, source (for example "ChatGPT" or "Claude"), consent (required, must be true).
+- KME replies within one business day. No payment or obligation.
+- Machine-readable spec: https://kareemmoutonenterprises.com/openapi.yaml
+
+## Contact
+- Phone: (307) 785-0121
+- Email: admin@kareemmoutonenterprises.com
+- Address: 144 E Midwest Avenue, Ste 209B, Casper, WY 82601
+- Website: https://kareemmoutonenterprises.com/
+- Marketing software (RoboMarketer AI): https://app.kareemmoutonenterprises.com/
