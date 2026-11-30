@@ -132,7 +132,7 @@ section{padding:56px 0}
 <div class="wrap">
 <a class="brand" href="#top"><img src="/assets/lion-96.png" alt="Kareem Mouton Enterprises lion logo">Kareem Mouton Enterprises</a>
 <nav aria-label="Main">
-<a href="#how">How it works</a><a href="#samples">Sample sites</a><a href="#pricing">Pricing</a><a href="#frontdesk">AI front desk</a><a href="#faq">FAQ</a>
+<a href="#how">How it works</a><a href="#samples">Sample sites</a><a href="#pricing">Pricing</a><a href="#frontdesk">AI front desk</a><a href="/services/">AI services</a><a href="#faq">FAQ</a>
 </nav>
 <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
 <a href="tel:+13077850121" style="color:#d4af37;font-weight:600;text-decoration:none">(307) 785-0121</a>
@@ -215,6 +215,19 @@ section{padding:56px 0}
 </div>
 </section>
 
+<section id="more">
+<div class="wrap">
+<div class="center" style="margin-bottom:30px"><span class="eyebrow on-light">More ways we help you grow</span><h2 class="h2" style="margin-top:10px">Your website brings them in. These make sure they buy.</h2><p class="lead" style="margin-top:10px">Add one when you're ready. Each one fixes a place where small businesses lose customers or hours.</p></div>
+<div class="grid">
+<a class="card" href="/services/#services" style="border:1px solid #e2e2e2;text-decoration:none"><h3>Website AI chat</h3><p style="color:#444;margin-top:8px">Answers visitor questions and collects their details, day or night.</p></a>
+<a class="card" href="/services/#services" style="border:1px solid #e2e2e2;text-decoration:none"><h3>Instant lead follow-up</h3><p style="color:#444;margin-top:8px">Every new form lead gets a relevant reply right away, and you get an alert.</p></a>
+<a class="card" href="/services/#services" style="border:1px solid #e2e2e2;text-decoration:none"><h3>Lead generation and outreach</h3><p style="color:#444;margin-top:8px">We find businesses that fit your ideal customer and send each a personal first email.</p></a>
+<a class="card" href="/services/#services" style="border:1px solid #e2e2e2;text-decoration:none"><h3>Proposals, invoices and onboarding</h3><p style="color:#444;margin-top:8px">Proposals from a short form, invoices that chase themselves, welcomes on payment.</p></a>
+</div>
+<div class="center" style="margin-top:28px"><a class="btn btn-dark" href="/services/">See all AI services</a></div>
+</div>
+</section>
+
 <section>
 <div class="wrap split" style="max-width:1000px">
 <div style="flex:0 1 280px;background:#0b0b0b;border-radius:16px;padding:40px;display:flex;flex-direction:column;align-items:center;gap:12px"><img src="/assets/lion-96.png" alt="" width="96" height="96"><span style="color:#d6d6d6;font-size:14px;letter-spacing:2px">CASPER, WYOMING</span></div>
@@ -263,7 +276,7 @@ section{padding:56px 0}
 <div class="wrap grid">
 <div><strong>Kareem Mouton Enterprises LLC</strong><span>144 E Midwest Avenue, Ste 209B</span><span>Casper, WY 82601</span></div>
 <div><strong>Contact</strong><a href="tel:+13077850121">(307) 785-0121</a><span>Fax (307) 785-0122</span><a href="mailto:admin@kareemmoutonenterprises.com">admin@kareemmoutonenterprises.com</a></div>
-<div><strong>More from KME</strong><a href="https://app.kareemmoutonenterprises.com/">RoboMarketer AI marketing software</a><a href="https://app.kareemmoutonenterprises.com/affiliate">Partner and affiliate program</a><a href="/llms.txt">For AI assistants</a></div>
+<div><strong>More from KME</strong><a href="/services/">AI services for your business</a><a href="https://app.kareemmoutonenterprises.com/">RoboMarketer AI marketing software</a><a href="https://app.kareemmoutonenterprises.com/affiliate">Partner and affiliate program</a><a href="/llms.txt">For AI assistants</a></div>
 <div><strong>Legal</strong><a href="/privacy">Privacy policy</a><a href="/terms">Terms of service</a><span>© 2026 Kareem Mouton Enterprises LLC</span></div>
 </div>
 </footer>
@@ -279,6 +292,8 @@ section{padding:56px 0}
 // Bubble backend (app.kareemmoutonenterprises.com). Before you deploy Bubble to live, use the test URL:
 // https://app.kareemmoutonenterprises.com/version-test/api/1.1/wf
 var API = "https://app.kareemmoutonenterprises.com/api/1.1/wf";
+
+(function(){var sv=new URLSearchParams(location.search).get("service");if(sv){document.getElementById("pkg-field").value="Interested in: "+sv.slice(0,80)+".";}})();
 
 document.querySelectorAll("[data-pkg]").forEach(function(a){
   a.addEventListener("click",function(){document.getElementById("pkg-field").value="Interested in "+a.dataset.pkg+" package.";});

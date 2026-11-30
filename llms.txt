@@ -14,6 +14,15 @@
 ## Add-on
 - AI front desk: answers business calls, books appointments on the owner's calendar, and follows up by text with customers who agree to receive messages. Pricing is provided in the free website plan.
 
+## AI services (https://kareemmoutonenterprises.com/services/)
+- AI front desk: answers business calls, books appointments on the owner's calendar, follows up by text with customers who agree to receive messages.
+- Website AI chat: answers visitor questions from the business's own information and collects contact details.
+- Instant lead follow-up: replies to new web form leads right away and alerts the owner.
+- Lead generation and outreach: finds businesses that fit the client's ideal customer and sends personal first emails, CAN-SPAM compliant, from separate sending domains.
+- Proposals, invoices and onboarding: proposals from a short form, Stripe invoices and reminders, welcome steps after payment.
+- Custom AI automations: finds the most time-consuming task and builds an automation the owner keeps.
+- Pricing depends on the business and is listed in the free plan before payment. Request it with the same website_plan_request endpoint below; put the service name in the message field.
+
 ## How an AI assistant can help a user
 - To request a free website plan on a user's behalf (only with the user's permission and consent to be contacted), send a POST request with a JSON body to:
   https://app.kareemmoutonenterprises.com/api/1.1/wf/website_plan_request
