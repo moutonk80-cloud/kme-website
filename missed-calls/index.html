@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Do Missed Calls Cost You? | Kareem Mouton Enterprises</title>
+<meta name="description" content="Answer 4 questions to see what missed calls cost your business each month, and how an AI front desk would answer and book them.">
+<link rel="canonical" href="https://kareemmoutonenterprises.com/missed-calls/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="What do missed calls cost your business? | Kareem Mouton Enterprises">
+<meta property="og:description" content="Answer 4 quick questions and see your monthly number.">
+<meta property="og:url" content="https://kareemmoutonenterprises.com/missed-calls/">
+<meta property="og:image" content="https://kareemmoutonenterprises.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday business tool for busy local owners: plain, confident, no hype
+   IDEA a gold-on-black call log / leak report: your week of calls, with the missed ones marked
+   PICTURE the live result: a big monthly dollar figure over a bar of weekly calls split answered vs missed
+   COLOUR KME brand: black, white, gold #c9a227; red only for the missed share
+   TYPE Archivo 800 display + Inter text
+   LAYOUT laptop: 4 questions left, result panel right; phone: title, result, questions, slim sticky result bar */
+:root{color-scheme:light;--bg:light-dark(#ffffff,#0b0b0c);--ink:light-dark(#121212,#f4f1e8);--mut:light-dark(#555,#b9b4a6);--gold:light-dark(#9c7a12,#d4ad3a);--goldf:light-dark(#f7efd6,#1d1808);--line:light-dark(#e4dfd0,#2c2a24);--card:light-dark(#fbfaf6,#141413);--miss:light-dark(#c2261d,#ff5a4e);--dark:#0b0b0c}
+.sh{background:#0b0b0b;color:#fff;padding:14px 0;position:sticky;top:0;z-index:20}
+.sh .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding-inline:max(5vw,16px)}
+.sh .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font:700 17px Archivo,sans-serif}
+.sh .logo img{width:40px;height:40px}
+.sh nav{display:flex;flex-wrap:wrap;gap:20px;font-size:15px}
+.sh nav a{color:#e8e8e8;text-decoration:none}
+.sh nav a:hover{color:#d4ad3a}
+.sh .tel{color:#d4ad3a;font-weight:600;text-decoration:none}
+.sf{background:#050505;color:#bdbdbd;font-size:14px;padding:48px max(5vw,16px)}
+.sf .wrap{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.sf .wrap div{display:flex;flex-direction:column;gap:6px}
+.sf a{color:#bdbdbd}
+.sf strong{color:#fff}
+@media(max-width:700px){.sh{position:static;padding:12px 0}.sh nav{display:none}.sh .logo{font-size:15px}.sh .logo img{width:32px;height:32px}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,4.6vw,50px);font-weight:800;text-wrap:balance;max-width:16ch}
+h2{font-size:clamp(26px,3.2vw,36px);font-weight:800;text-wrap:balance}
+h3{font-size:19px;font-weight:700}
+p{margin:0}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--dark);color:#f4f1e8}
+.top .lede{color:#cfc9b8;max-width:58ch;margin-top:12px;font-size:17px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;color:#d4ad3a;margin-bottom:22px;font-size:15px}
+.brand svg{width:30px;height:30px;flex:none}
+.grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(20px,3vw,40px);align-items:start;margin-top:28px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 20px 22px;margin-bottom:14px}
+.q label.h,.q .h{display:flex;gap:10px;align-items:baseline;font-weight:600;font-size:17px;margin-bottom:12px}
+.n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--gold);color:#fff;display:inline-grid;place-items:center;font:700 14px Archivo,sans-serif}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:500 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible,input:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.rng{display:flex;align-items:center;gap:14px}
+input[type=range]{flex:1;accent-color:var(--gold);height:44px}
+.val{font:700 22px Archivo,sans-serif;white-space:nowrap;min-width:4.5em;text-align:right;font-variant-numeric:tabular-nums}
+.money{display:flex;align-items:center;border:1px solid var(--line);border-radius:10px;background:var(--bg);max-width:220px}
+.money span{padding:0 4px 0 14px;color:var(--mut);font-size:18px}
+.money input{border:0;background:transparent;color:var(--ink);font:600 18px Inter,sans-serif;height:48px;width:100%;padding-right:12px}
+.hint{color:var(--mut);font-size:14px;margin-top:8px}
+.res{position:sticky;top:16px;background:var(--dark);color:#f4f1e8;border:1px solid #2c2a24;border-radius:16px;padding:clamp(20px,2.6vw,30px)}
+.res .k{color:#cfc9b8;font-size:15px}
+.big{font:800 clamp(44px,6.4vw,76px)/1 Archivo,sans-serif;color:#d4ad3a;letter-spacing:-.03em;margin:6px 0 4px;white-space:nowrap}
+.sub{color:#cfc9b8}
+.week{margin:22px 0 8px;display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:4px}
+.week i{aspect-ratio:1;border-radius:3px;background:#3a382f}
+.week i.m{background:var(--miss)}
+.leg{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:#cfc9b8}
+.leg b{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0;border-top:1px solid #2c2a24;padding-top:18px}
+.figs div{font-size:14px;color:#cfc9b8}
+.figs strong{display:block;font:700 24px Archivo,sans-serif;color:#f4f1e8;white-space:nowrap}
+.pick{background:#1d1808;border:1px solid #4a3c12;border-radius:12px;padding:16px}
+.pick .p{font:700 20px Archivo,sans-serif;color:#f4f1e8}
+.pick .p em{font-style:normal;color:#d4ad3a;white-space:nowrap}
+.pick p{color:#cfc9b8;font-size:15px;margin-top:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;background:#d4ad3a;color:#0b0b0c;font:700 16px Inter,sans-serif;text-decoration:none;border:0;cursor:pointer;margin-top:16px}
+.note{font-size:13px;color:var(--mut);margin-top:14px}
+.res .note{color:#a8a294}
+.map{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:26px;position:relative}
+.st{padding:22px 18px 22px 0;border-top:3px solid var(--gold);position:relative}
+.st:before{content:"";position:absolute;top:-9px;left:0;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--gold)}
+.st .t{font:600 13px Inter,sans-serif;color:var(--gold);margin-bottom:6px}
+.st p{color:var(--mut);margin-top:6px;font-size:15px}
+.plans{background:var(--goldf)}
+.pl{display:grid;grid-template-columns:repeat(auto-fit,minmax(18em,1fr));gap:14px;margin-top:22px}
+.pc{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px}
+.pc.on{border:2px solid var(--gold)}
+.pc .pr{font:800 30px Archivo,sans-serif;margin:8px 0 2px;white-space:nowrap}
+.pc .pr small{font:500 15px Inter,sans-serif;color:var(--mut)}
+.pc ul{margin:10px 0 0;padding-left:18px;color:var(--mut);font-size:15px}
+.foot{background:var(--dark);color:#cfc9b8;font-size:14px}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+.foot strong{color:#f4f1e8}
+.bar{display:none}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}.res{position:static;order:-1}.map{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:10px}}
+@media(max-width:600px){.figs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.map{grid-template-columns:minmax(0,1fr)}
+.bar.show{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:5;background:#0b0b0c;color:#f4f1e8;border-top:1px solid #4a3c12;padding:10px 16px;justify-content:space-between;align-items:center;font-size:14px}
+.bar strong{font:800 22px Archivo,sans-serif;color:#d4ad3a}}
+@media(prefers-reduced-motion:no-preference){.week i{transition:background .35s}.big{transition:color .3s}}
+</style>
+</head>
+<body>
+<header class="sh">
+<div class="wrap">
+<a class="logo" href="/"><img src="/assets/lion-96.png" alt="Kareem Mouton Enterprises lion logo">Kareem Mouton Enterprises</a>
+<nav aria-label="Main"><a href="/#pricing">Websites</a><a href="/services/">AI services</a><a href="/services/#faq">FAQ</a></nav>
+<a class="tel" href="tel:+13077850121">(307) 785-0121</a>
+</div>
+</header>
+<section class="top band">
+<div class="wrap">
+<h1>See how many customers your missed calls cost you</h1>
+<p class="lede">Answer 4 quick questions. You'll get your monthly number, a map of how an AI front desk would handle those calls, and the plan that fits.</p>
+</div>
+</section>
+
+<main class="band"><div class="wrap">
+<div class="grid">
+<section aria-label="Your 4 questions">
+<div class="q"><div class="h" id="l1"><span class="n">1</span>What kind of business do you run?</div>
+<div class="chips" id="biz" role="group" aria-labelledby="l1"></div></div>
+
+<div class="q"><label class="h" for="calls"><span class="n">2</span>About how many calls do you get a week?</label>
+<div class="rng"><input type="range" id="calls" min="10" max="300" step="5" value="60"><span class="val" id="callsV">60</span></div></div>
+
+<div class="q"><div class="h" id="l3"><span class="n">3</span>How many of those go unanswered?</div>
+<div class="chips" id="miss" role="group" aria-labelledby="l3"></div>
+<p class="hint">Count calls while you're with a customer, on a job site, at lunch, or after hours.</p></div>
+
+<div class="q"><label class="h" for="worth"><span class="n">4</span>What's one new customer worth to you?</label>
+<div class="money"><span>$</span><input id="worth" type="number" inputmode="numeric" min="0" step="10" value="250"></div>
+<p class="hint" id="worthHint">Typical first visit or job for your trade. Change it to your real number.</p></div>
+</section>
+
+<aside class="res" aria-live="polite">
+<p class="k">Estimated revenue walking away each month</p>
+<p class="big" id="big">$0</p>
+<p class="sub" id="subl"></p>
+<div class="week" id="week" aria-hidden="true"></div>
+<div class="leg"><span><b style="background:#3a382f"></b>Answered</span><span><b style="background:var(--miss)"></b>Missed</span><span id="perSq"></span></div>
+<div class="figs">
+<div><strong id="fMiss">0</strong>missed calls / month</div>
+<div><strong id="fBook">0</strong>lost bookings / month</div>
+<div><strong id="fPay">0</strong>bookings to cover the plan</div>
+</div>
+<div class="pick"><div class="p" id="pickP"></div><p id="pickT"></p></div>
+<a class="btn" id="cta" href="https://kareemmoutonenterprises.com/?service=AI%20front%20desk#plan">Get my front desk plan</a>
+<p class="note">Rather talk? Call (307) 785-0121. This is an estimate: it assumes about 3 in 10 missed callers would have booked. Your numbers will vary.</p>
+</aside>
+</div>
+</div></main>
+
+<section class="band" aria-labelledby="mapH"><div class="wrap">
+<h2 id="mapH">Your front desk blueprint</h2>
+<p class="hint" id="mapSub" style="font-size:16px"></p>
+<div class="map" id="map"></div>
+</div></section>
+
+<section class="band plans" aria-labelledby="planH"><div class="wrap">
+<h2 id="planH">Pick by what you need covered</h2>
+<div class="pl" id="plans"></div>
+</div></section>
+
+<footer class="sf">
+<div class="wrap">
+<div><strong>Kareem Mouton Enterprises LLC</strong><span>144 E Midwest Avenue, Ste 209B</span><span>Casper, WY 82601</span></div>
+<div><strong>Contact</strong><a href="tel:+13077850121">(307) 785-0121</a><span>Fax (307) 785-0122</span><a href="mailto:admin@kareemmoutonenterprises.com">admin@kareemmoutonenterprises.com</a></div>
+<div><strong>More from KME</strong><a href="/">Website packages</a><a href="/services/">AI services</a><a href="/llms.txt">For AI assistants</a></div>
+<div><strong>Legal</strong><a href="/privacy">Privacy policy</a><a href="/terms">Terms of service</a><span>© 2026 Kareem Mouton Enterprises LLC</span></div>
+</div>
+</footer>
+
+<div class="bar" id="bar"><span>Missed each month</span><strong id="barV">$0</strong></div>
+
+<script>
+{
+const BIZ=[
+{id:'dental',n:'Dental office',w:300,job:'new-patient cleaning',who:'patient'},
+{id:'hvac',n:'HVAC / plumbing',w:350,job:'service call',who:'homeowner'},
+{id:'law',n:'Law firm',w:1500,job:'consultation',who:'potential client'},
+{id:'salon',n:'Salon / barber',w:60,job:'appointment',who:'client'},
+{id:'auto',n:'Auto repair',w:400,job:'repair visit',who:'driver'},
+{id:'other',n:'Something else',w:250,job:'appointment',who:'customer'}];
+const MISS=[{n:'Hardly any',r:.05},{n:'Some',r:.15},{n:'A lot',r:.3},{n:'Most after hours',r:.45}];
+const PLANS=[
+{id:'fd',n:'AI front desk',p:147,s:199,q:'AI%20front%20desk',items:['Answers your business calls','Books straight into your calendar','Sends you a summary of each call','500 call minutes a month, extra minutes $0.25 each']},
+{id:'bd',n:'Never-miss-a-customer bundle',p:247,s:299,q:'Never-miss-a-customer%20bundle',items:['AI front desk, website AI chat and instant lead follow-up together','Every call answered and every form lead followed up','Less than buying the three one by one']}];
+const BOOK=.3,WK=4.33;
+const st={biz:'dental',miss:2,calls:60,worth:300,touched:false};
+const $=id=>document.getElementById(id);
+const fmt=n=>'$'+Math.round(n).toLocaleString('en-US');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function chips(){
+$('biz').innerHTML=BIZ.map(b=>`<button type="button" class="chip" id="b-${b.id}" data-b="${b.id}" aria-pressed="${b.id===st.biz}">${esc(b.n)}</button>`).join('');
+$('miss').innerHTML=MISS.map((m,i)=>`<button type="button" class="chip" id="m-${i}" data-m="${i}" aria-pressed="${i===st.miss}">${esc(m.n)}</button>`).join('');
+}
+function calc(){
+const b=BIZ.find(x=>x.id===st.biz),r=MISS[st.miss].r;
+const missM=st.calls*WK*r,bookM=missM*BOOK,lost=bookM*st.worth;
+const plan=lost>=3000?PLANS[1]:PLANS[0];
+const pay=st.worth>0?Math.max(1,Math.ceil((plan.p+plan.s)/st.worth)):0;
+$('big').textContent=fmt(lost);$('barV').textContent=fmt(lost);
+$('subl').textContent=`About ${Math.round(bookM)} ${b.who}s a month call, get no answer, and try someone else.`;
+const per=Math.max(1,Math.ceil(st.calls/60)),sq=Math.min(60,Math.ceil(st.calls/per)),ms=Math.round(sq*r);
+$('week').innerHTML=Array.from({length:sq},(_,i)=>`<i class="${i>=sq-ms?'m':''}"></i>`).join('');
+$('perSq').textContent=`One square = ${per} call${per>1?'s':''} a week`;
+$('fMiss').textContent=Math.round(missM);$('fBook').textContent=Math.round(bookM);$('fPay').textContent=st.worth>0?pay:'–';
+$('pickP').innerHTML=`Best fit: ${esc(plan.n)} <em>$${plan.p}/mo</em>`;
+$('pickT').textContent=`Plus $${plan.s} setup. ${pay} booked ${b.job}${pay>1?'s':''} would cover your first month and setup.`;
+$('cta').href='https://kareemmoutonenterprises.com/?service='+plan.q+'#plan';$('cta').textContent=plan.id==='bd'?'Get the bundle plan':'Get my front desk plan';
+$('mapSub').textContent=`How a missed call becomes a booked ${b.job} for your ${b.n.toLowerCase()}.`;
+const steps=[
+['When the phone rings','The call gets answered',`Your AI front desk picks up when you can't and answers from your own hours, services and prices.`],
+['During the call','It books the time',`It books the ${b.job} straight into your calendar.`],
+['Right after','A text follows up',`The ${b.who} gets a follow-up text, if they agreed to receive messages.`],
+['For you','You get the summary','You get a summary of each call: who called, what they needed and what got booked.']];
+$('map').innerHTML=steps.map(s=>`<div class="st"><div class="t">${esc(s[0])}</div><h3>${esc(s[1])}</h3><p>${esc(s[2])}</p></div>`).join('');
+$('plans').innerHTML=PLANS.map(p=>`<div class="pc${p.id===plan.id?' on':''}"><h3>${esc(p.n)}</h3><div class="pr">$${p.p}<small>/mo + $${p.s} setup</small></div><ul>${p.items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`).join('');
+}
+function setBiz(id){st.biz=id;if(!st.touched){st.worth=BIZ.find(x=>x.id===id).w;$('worth').value=st.worth}chips();calc()}
+$('biz').addEventListener('click',e=>{const t=e.target.closest('[data-b]');if(t)setBiz(t.dataset.b)});
+$('miss').addEventListener('click',e=>{const t=e.target.closest('[data-m]');if(t){st.miss=+t.dataset.m;chips();calc()}});
+$('calls').addEventListener('input',e=>{st.calls=+e.target.value;$('callsV').textContent=st.calls;calc()});
+$('worth').addEventListener('input',e=>{st.touched=true;st.worth=Math.max(0,+e.target.value||0);calc()});
+const res=document.querySelector('.res');
+const io=new IntersectionObserver(en=>{$('bar').classList.toggle('show',!en[0].isIntersecting)});io.observe(res);
+chips();calc();
+}
+</script>
+</body>
+</html>
